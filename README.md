@@ -276,12 +276,6 @@ MIT License - See LICENSE file for details
 - Icons from Emoji
 - Built with Expo
 
-## 📞 Support
-
-- Issues: GitHub Issues
-- Email: support@yourapp.com
-- Documentation: Wiki
-
 ## 🎯 Roadmap
 
 - [ ] iOS standalone app
