@@ -2,7 +2,8 @@
 
 A senior-friendly medication reminder and alarm clock app built with React Native (Expo). Features large text, visual alerts, custom medication scheduling, and an animated dog companion to make taking medication fun and engaging! 🐕
 
-![App Preview](https://via.placeholder.com/800x400/1a1a2e/00d2ff?text=Senior+Alarm+Clock)
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/886b5c51-95a9-4385-a97c-1a9491fb0877" />
+
 
 ## ✨ Features
 
@@ -301,19 +302,19 @@ MIT License - See LICENSE file for details
 ## 📸 Screenshots
 
 **Main Screen**
-<img width="492" height="905" alt="image" src="https://github.com/user-attachments/assets/b3c2701d-8028-454d-b995-cd7f8f23fd49" />
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/b3c2701d-8028-454d-b995-cd7f8f23fd49" />
 
 
 **Add Medication Modal**
-<img width="497" height="906" alt="image" src="https://github.com/user-attachments/assets/5eac403b-80be-4c2b-924c-a2c2dc4aa440" />
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/5eac403b-80be-4c2b-924c-a2c2dc4aa440" />
 
 
 **Alarm Ringing**
-<img width="492" height="900" alt="image" src="https://github.com/user-attachments/assets/b08a1873-4ff8-41e5-843d-94f366425426" />
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/b08a1873-4ff8-41e5-843d-94f366425426" />
 
 
 **Clear All Confirmation**
-<img width="497" height="916" alt="image" src="https://github.com/user-attachments/assets/2096c6e0-6610-4ca0-a5a8-d7e49081a50c" />
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/2096c6e0-6610-4ca0-a5a8-d7e49081a50c" />
 
 
 ---
