@@ -301,16 +301,20 @@ MIT License - See LICENSE file for details
 ## 📸 Screenshots
 
 **Main Screen**
-https://via.placeholder.com/300x600/1a1a2e/00d2ff?text=Main+Screen
+<img width="492" height="905" alt="image" src="https://github.com/user-attachments/assets/b3c2701d-8028-454d-b995-cd7f8f23fd49" />
+
 
 **Add Medication Modal**
-https://via.placeholder.com/300x600/1a1a2e/2ecc71?text=Add+Medication
+<img width="497" height="906" alt="image" src="https://github.com/user-attachments/assets/5eac403b-80be-4c2b-924c-a2c2dc4aa440" />
+
 
 **Alarm Ringing**
-https://via.placeholder.com/300x600/1a1a2e/ff4757?text=Alarm+Ringing
+<img width="492" height="900" alt="image" src="https://github.com/user-attachments/assets/b08a1873-4ff8-41e5-843d-94f366425426" />
+
 
 **Clear All Confirmation**
-https://via.placeholder.com/300x600/1a1a2e/ff6b6b?text=Clear+All
+<img width="497" height="916" alt="image" src="https://github.com/user-attachments/assets/2096c6e0-6610-4ca0-a5a8-d7e49081a50c" />
+
 
 ---
 
