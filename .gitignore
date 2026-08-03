@@ -41,3 +41,21 @@ app-example
 # generated native folders
 /ios
 /android
+# .gitignore
+node_modules/
+.expo/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+.DS_Store
+*.log
+.env
+*.local
+package-lock.json
+yarn.lock
