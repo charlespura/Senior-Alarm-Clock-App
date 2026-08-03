@@ -50,7 +50,7 @@ A senior-friendly medication reminder and alarm clock app built with React Nativ
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/senior-alarm-clock.git
+git clone https://github.com/charlespura/Senior-Alarm-Clock-App.git
 cd senior-alarm-clock
 ```
 
